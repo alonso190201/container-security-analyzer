@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analizador de Seguridad de Contenedores</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div id="demo-banner" class="demo-banner" style="display: none;">
+            🎯 MODO DEMO - Docker no está disponible. Mostrando datos de ejemplo.
+        </div>
+        
+        <header>
+            <h1>🔒 Analizador de Seguridad de Contenedores</h1>
+            <button class="refresh-btn" onclick="loadContainers()">🔄 Actualizar</button>
+        </header>
+
+        <div class="main-content">
+            <div class="containers-section">
+                <h2>Contenedores</h2>
+                <div id="containers-list" class="containers-list">
+                    <p class="loading">Cargando contenedores...</p>
+                </div>
+            </div>
+
+            <div class="details-section" id="details-section">
+                <div class="placeholder">
+                    <p>Selecciona un contenedor para analizar su seguridad</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

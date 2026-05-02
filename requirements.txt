@@ -1,0 +1,4 @@
+docker>=6.0.0
+flask>=2.3.0
+requests>=2.31.0
+gunicorn>=20.1.0
